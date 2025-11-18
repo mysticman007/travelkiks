@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TravelKik</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <header>
+      <nav>
+        <!-- Logo -->
+        <a href="#">TravelKik</a>
+
+        <!-- Desktop Menu Links -->
+        <div>
+          <a href=".home">Home</a>
+          <a href=".destinations">Destinations</a>
+          <a href=".packages">Packages</a>
+          <a href="#about">About Us</a>
+        </div>
+
+        <!-- CTA Button -->
+        <a class="first-button" href="#"> Book Now </a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section with Primary Call-to-Action -->
+      <section class="home">
+        <!-- Background Image -->
+        <img src="./images/travel2.jpg" alt="Scenic Travel Destination" />
+        <!-- Overlay (invisible without CSS) -->
+        <div></div>
+        <div>
+          <h1>Explore Your Next Adventure</h1>
+          <p>Hand-crafted tours and breathtaking destinations await.</p>
+          <!-- CTA Button -->
+          <a href="#destinations"> Start Exploring </a>
+        </div>
+      </section>
+
+      <!-- Search Filters Section -->
+
+      <section>
+        <div>
+          <h2>Find Your Perfect Trip</h2>
+          <div>
+            <!-- Destination Filter -->
+            <div>
+              <label for="destination">Destination</label>
+              <select class="destination">
+                <option>Anywhere</option>
+                <option>Paris, France</option>
+                <option>Kyoto, Japan</option>
+                <option>Banff, Canada</option>
+                <option>Machu Picchu, Peru</option>
+              </select>
+            </div>
+
+            <!-- Type Filter -->
+            <div>
+              <label for="type">Trip Type</label>
+              <select class="type">
+                <option>All Types</option>
+                <option>Relaxation</option>
+                <option>Adventure</option>
+                <option>Cultural</option>
+              </select>
+            </div>
+
+            <!-- Duration Filter -->
+            <div>
+              <label for="duration">Duration</label>
+              <select class="duration">
+                <option>Any Length</option>
+                <option>1-7 Days</option>
+                <option>7-14 Days</option>
+                <option>2+ Weeks</option>
+              </select>
+            </div>
+
+            <!-- Search Button (CTA) -->
+            <div>
+              <button>Search Tours</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Destinations (Card Layouts) -->
+      <section class="destinations">
+        <h2>Top Featured Destinations</h2>
+
+        <!-- Grid of Cards -->
+        <div>
+          <!-- Destination Card 1: Paris -->
+          <div>
+            <img src="./images/paris.jpg" alt="Eiffel Tower, Paris" />
+            <div>
+              <h3>Paris, France</h3>
+              <p>
+                Experience the romance, art, and iconic landmarks of the City of
+                Lights.
+              </p>
+              <div>
+                <span>Starting from $1,200</span>
+                <span> ★ 4.8 (250 reviews) </span>
+              </div>
+              <!-- Secondary CTA -->
+              <a href="#"> View Details </a>
+            </div>
+          </div>
+
+          <!-- Destination Card 2: Kyoto -->
+          <div>
+            <img src="./images/japan.jpg" alt="Bamboo Forest, Kyoto" />
+            <div>
+              <h3>Kyoto, Japan</h3>
+              <p>
+                Discover ancient temples, traditional tea houses, and serene
+                bamboo forests.
+              </p>
+              <div>
+                <span>Starting from $1,800</span>
+                <span> ★ 4.9 (310 reviews) </span>
+              </div>
+              <!-- Secondary CTA -->
+              <a href="#"> View Details </a>
+            </div>
+          </div>
+
+          <!-- Destination Card 3: Banff -->
+          <div>
+            <img src="./images/canada.jpg" alt="Lake Louise, Banff" />
+            <div>
+              <h3>Banff, Canada</h3>
+              <p>
+                Majestic mountains, turquoise lakes, and unparalleled wilderness
+                adventures.
+              </p>
+              <div>
+                <span>Starting from $950</span>
+                <span> ★ 4.7 (188 reviews) </span>
+              </div>
+              <!-- Secondary CTA -->
+              <a href="#"> View Details </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tour Packages Section -->
+      <section class="packages">
+        <div>
+          <h2>Exclusive Tour Packages</h2>
+
+          <div>
+            <!-- Package 1: The European Explorer -->
+            <div>
+              <div>
+                <h3>The European Explorer (14 Days)</h3>
+                <p>London, Paris, Rome, Berlin</p>
+                <p>
+                  A grand tour combining history, culture, and cuisine across
+                  all capitals.
+                </p>
+              </div>
+              <div>
+                <span>$3,499</span>
+                <!-- CTA Button -->
+                <a href="#"> Book Package </a>
+                <!-- Gemini Feature Button (Now inert) -->
+                <button>Generate Itinerary ✨</button>
+              </div>
+            </div>
+
+            <!-- Package 2: Southeast Asian Beaches -->
+            <div>
+              <div>
+                <h3>Southeast Asian Beaches (7 Days)</h3>
+                <p>Bali & Phuket</p>
+                <p>
+                  White sands, crystal waters, and vibrant nightlife for you.
+                </p>
+              </div>
+              <div>
+                <span>$1,999</span>
+                <!-- CTA Button -->
+                <a href="#"> Book Package </a>
+                <!-- Gemini Feature Button (Now inert) -->
+                <button>Generate Itinerary ✨</button>
+              </div>
+            </div>
+
+            <!-- Package 3: African Safari Adventure -->
+            <div>
+              <div>
+                <h3>African Safari Adventure (10 Days)</h3>
+                <p>Serengeti National Park, Tanzania</p>
+                <p>
+                  Witness the Great Migration and the Big Five with experts.
+                </p>
+              </div>
+              <div>
+                <span>$4,850</span>
+                <!-- CTA Button -->
+                <a href="#"> Book Package </a>
+                <!-- Gemini Feature Button (Now inert) -->
+                <button>Generate Itinerary ✨</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div>
+        <h3>TravelKik</h3>
+        <p>&copy; 2024 TravelKik, Inc. All rights reserved.</p>
+        <div class="contact">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
